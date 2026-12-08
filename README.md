@@ -55,7 +55,7 @@ QA에서 몸에 익힌 방식 그대로 끝까지 검증합니다. 그리고 그
 | 데이터 라벨링 QA · 팀 PM | 팀 프로젝트 | 900장 교차검수 · PR 130건 리뷰/머지 |
 | 머신비전 검사 | 프로젝트 | OpenCV · Rule 기반 OK/NG |
 | 딥러닝 비전 | 프로젝트 | YOLO11 · ResNet-18 Fine-tuning · Grad-CAM |
-| AI 모델 서빙 | 프로젝트 | FastAPI · Celery · Redis · PostgreSQL · Docker |
+| AI 모델 서빙 · 백엔드 | 프로젝트 | FastAPI · Django REST Framework · Celery · Redis · PostgreSQL · Docker |
 
 서로 떨어져 보이는 경험을 **"믿을 수 있는 AI 검사 시스템을 만들고, 설명하고, 고객에게 전달하는 일"** 하나로 연결하는 것이 제 강점입니다.
 
@@ -90,6 +90,7 @@ QA에서 몸에 익힌 방식 그대로 끝까지 검증합니다. 그리고 그
 - **FastAPI** 동기 추론 API + **Redis** 캐시 (캐시 응답 시간 **91% 단축**)
 - **Celery** 비동기 작업 (접수 **9.1 ms**) + **PostgreSQL** 작업 이력, **Docker Compose 4 services** 배포
 - 실환경 · 장애 테스트 **27/27 PASS**, 모델 교체 시나리오 검증
+- **Django REST Framework** 백엔드 — Django 모델 · DRF ViewSet · URL 라우팅으로 API 구성, AI 추론 서버와 분리한 구조 ([ai_drf_fastapi](https://github.com/yonghoonchoi88/ai_drf_fastapi))
 
 ### 📊 Data & Machine Learning
 - pandas · NumPy 데이터 분석 리포트, scikit-learn 회귀/분류, **Kaggle** (House Prices · Spaceship Titanic)
@@ -127,6 +128,7 @@ QA에서 몸에 익힌 방식 그대로 끝까지 검증합니다. 그리고 그
 
 **Serving / Infra**<br/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Django_REST_Framework-092E20?style=for-the-badge&logo=django&logoColor=white"/>
 <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white"/>
 <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>

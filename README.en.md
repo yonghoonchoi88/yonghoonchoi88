@@ -55,7 +55,7 @@ I verify things end to end, the way QA taught me. And I know how to **explain an
 | Labeling QA · team PM | Team project | 900 images cross-reviewed · 130 PRs reviewed and merged |
 | Machine vision inspection | Project | OpenCV · rule-based OK/NG |
 | Deep learning vision | Project | YOLO11 · ResNet-18 fine-tuning · Grad-CAM |
-| AI model serving | Project | FastAPI · Celery · Redis · PostgreSQL · Docker |
+| AI model serving · backend | Project | FastAPI · Django REST Framework · Celery · Redis · PostgreSQL · Docker |
 
 My strength is tying experiences that look unrelated into one job: **building trustworthy AI inspection systems, explaining them, and delivering them to customers.**
 
@@ -90,6 +90,7 @@ My strength is tying experiences that look unrelated into one job: **building tr
 - **FastAPI** sync inference API + **Redis** cache (**−91%** response time on cache hits)
 - **Celery** async jobs (accepted in **9.1 ms**) + **PostgreSQL** job history, deployed as **4 Docker Compose services**
 - **27/27** live and failure tests passed, including model-swap scenarios
+- **Django REST Framework** backend — Django models · DRF ViewSets · URL routing for the API, kept separate from the AI inference server ([ai_drf_fastapi](https://github.com/yonghoonchoi88/ai_drf_fastapi))
 
 ### 📊 Data & Machine Learning
 - pandas · NumPy analysis reports, scikit-learn regression / classification, **Kaggle** (House Prices · Spaceship Titanic)
@@ -127,6 +128,7 @@ My strength is tying experiences that look unrelated into one job: **building tr
 
 **Serving / Infra**<br/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Django_REST_Framework-092E20?style=for-the-badge&logo=django&logoColor=white"/>
 <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white"/>
 <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
