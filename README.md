@@ -1,4 +1,4 @@
-<img width="1600" height="400" alt="Yonghoon (James) Choi banner" src="https://github.com/user-attachments/assets/71135805-d047-4c36-b40d-d25105514860" />
+<img width="1600" height="400" alt="Yonghoon (James) Choi banner" src="assets/banner.png" />
 
 <div align="center">
 
