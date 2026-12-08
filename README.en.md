@@ -1,11 +1,11 @@
-<img width="1600" height="400" alt="James Yonghoon Choi banner" src="https://github.com/user-attachments/assets/71135805-d047-4c36-b40d-d25105514860" />
+<img width="1600" height="400" alt="Yonghoon (James) Choi banner" src="https://github.com/user-attachments/assets/71135805-d047-4c36-b40d-d25105514860" />
 
 <div align="center">
 
 [한국어](README.md) · **English**
 
 <a href="https://github.com/yonghoonchoi88">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=4F7BBF&center=true&vCenter=true&width=700&lines=5%2B+yrs+SQA+%26+Test+Automation+%40+Samsung+Electronics+USA;SpaceX+Starlink+satellite+network+validation;Vision+AI+%C2%B7+OpenCV+%C2%B7+YOLO11+%C2%B7+PyTorch+%C2%B7+FastAPI;7+yrs+B2B+overseas+sales+(Japan+%C2%B7+China);B.S.+Computer+Science+%40+University+of+Washington" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=4F7BBF&center=true&vCenter=true&width=700&lines=Technical+Sales+%C2%B7+Application+Engineering+%C2%B7+AI+Engineer;5%2B+yrs+SQA+%26+Test+Automation+(BTI+%C2%B7+Samsung+Electronics+America);SpaceX+Starlink+satellite+network+validation;Vision+AI+%C2%B7+OpenCV+%C2%B7+YOLO11+%C2%B7+PyTorch+%C2%B7+FastAPI;7+yrs+B2B+overseas+sales+(Japan+%C2%B7+China);B.S.+Computer+Science+%40+University+of+Washington" alt="typing"/>
 </a>
 
 <a href="mailto:y88.choi@gmail.com"><img src="https://img.shields.io/badge/Email-y88.choi%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
@@ -22,7 +22,7 @@
 ## 👋 About me
 
 I'm an **SQA engineer** who spent nearly five years at **Samsung Electronics America** validating **SpaceX Starlink** satellite and mobile network quality and building Python test automation,
-and before that, a **B2B overseas sales manager** who opened the Japanese and Chinese markets over seven years.
+and before that, an **overseas department team manager in B2B sales** who opened the Japanese and Chinese markets over seven years.
 Now I'm bringing both into **field-data-driven Vision AI**. I lived in North America for 15 years and work comfortably in English.
 
 I don't stop at getting a model to *run*.
@@ -35,13 +35,13 @@ I verify things end to end, the way QA taught me. And I know how to **explain an
 
 | Period | Organization | Role · Highlights |
 |:---:|---|---|
-| 2010.03 – 2017.03<br/><sub>Work</sub> | **KYSYS Corporation**<br/><sub>Korea</sub> | Overseas Sales Manager — B2B export to Japan and China, **+15% total revenue (~$4M)**, **top sales two years in a row** |
+| 2010.03 – 2017.03<br/><sub>Work</sub> | **KYSYS Corporation**<br/><sub>Korea</sub> | Overseas Department Team Manager — B2B export to Japan and China, **~USD 3.8M in annual exports (2015)**, **top sales two years in a row** |
 | ~ 2018.06<br/><sub>Education</sub> | **Green River College**<br/><sub>USA</sub> | Aeronautical Science (flight operations and maintenance) — **GPA 4.0** |
-| 2020.06 – 2020.12<br/><sub>Work</sub> | **BTI Solution**<br/><sub>USA</sub> | Software QA Tester — 4CC · 5CC · ULCA next-generation feature validation |
+| 2020.06 – 2020.12<br/><sub>Work</sub> | **BTI Solutions**<br/><sub>USA</sub> | Software QA Tester — 4CC · 5CC · ULCA next-generation feature validation |
 | 2020.12 – 2025.09<br/><sub>Work</sub> | **Samsung Electronics America**<br/><sub>Bellevue, WA</sub> | SQA Software Engineer — **SpaceX × T-Mobile** satellite project, Python test automation framework (TMO · VZW · AT&T) |
-| ~ 2022.08<br/><sub>Education</sub> | **University of Washington**<br/><sub>USA</sub> | B.S. Computer Science — **GPA 3.9 · Dean's List** |
+| 2020.09 – 2022.08<br/><sub>Education</sub> | **University of Washington**<br/><sub>USA</sub> | B.S. Computer Science & Software Engineering — **GPA 3.71 · Dean's List** (while working full-time at BTI · Samsung) |
 | 2026.07 – 2027.02<br/><sub>Training</sub> | **VISOL**<br/><sub>Korea</sub> | Field-data Vision AI & Industrial Vertical AI program (full-time) |
-| **Next**<br/><sub>Goal</sub> | — | **Technical Sales & Vision AI Engineer** |
+| **Next**<br/><sub>Goal</sub> | — | **Technical Sales · Application Engineering · AI Engineer** |
 
 ---
 
@@ -51,7 +51,7 @@ I verify things end to end, the way QA taught me. And I know how to **explain an
 |---|:---:|---|
 | Satellite / mobile network SQA | **5 yrs, industry** | Samsung Electronics America · SpaceX Starlink |
 | Python test automation | **5 yrs, industry** | Qualcomm QCAT / RCT · Jenkins · Jira |
-| B2B overseas sales | **7 yrs, industry** | Japan · China · +15% revenue |
+| B2B overseas sales | **7 yrs, industry** | 13 accounts in Japan · 2 in China · ~USD 3.8M annual exports |
 | Labeling QA · team PM | Team project | 900 images cross-reviewed · 130 PRs reviewed and merged |
 | Machine vision inspection | Project | OpenCV · rule-based OK/NG |
 | Deep learning vision | Project | YOLO11 · ResNet-18 fine-tuning · Grad-CAM |
@@ -151,12 +151,12 @@ My strength is tying experiences that look unrelated into one job: **building tr
 | Area | Achievement |
 |---|---|
 | 🛰️ Satellite QA | Led test environment design and integration testing for the **SpaceX × T-Mobile** satellite project, planning to launch (Samsung Electronics America) |
-| 🤖 Test Automation | Python multi-network test automation framework + QCAT/RCT log and packet analysis pipeline (2022–2025) |
-| 💼 Overseas Sales | Grew total revenue **15% (~$4M)** in Japan and China, **top sales two years running**, #1 in customer satisfaction |
-| 🎓 Academics | UW Computer Science **GPA 3.9 · Dean's List** / Green River College Aeronautical Science **GPA 4.0** |
+| 🤖 Test Automation | Python multi-network test automation framework + QCAT/RCT log and packet analysis pipeline (2022.12–2025.09) |
+| 💼 Overseas Sales | Built Japan and China B2B exports to **~USD 3.8M a year (2015)**, opening 13 accounts in Japan and 2 in China, **top sales two years running**, #1 in customer satisfaction |
+| 🎓 Academics | UW Computer Science **GPA 3.71 · Dean's List** / Green River College Aeronautical Science **GPA 4.0** |
 | 🌱 Classification | Soybean leaf disease, ResNet-18 — val **0.767 → 0.993**, final test **0.953**; missed diseased leaves val **11 → 1** / test **0** |
 | ⚙️ Serving | FastAPI + Redis cache **−91%** · Celery async accept **9.1 ms** · live tests **27/27 PASS** |
-| 🥬 Detection | Kimchi foreign objects, YOLO11n — val mAP50 **0.622 → 0.756**, missed detections **159 → 60** (5-person team, PM) |
+| 🥬 Detection | Kimchi foreign objects, YOLO11n — val mAP50 **0.622 → 0.756**, missed detections **159 → 60**, final test mAP50 **0.606** (5-person team, PM) |
 | 🏷️ Data Quality | Built a labeling QA tool — **900/900** QA PASS, **52% (469)** of existing labels fixed, **130** PRs reviewed and merged |
 | ✋ Machine Vision | Real-time finger counting — accuracy **0.48 → 0.92**, **41** pytest tests including regression |
 
@@ -164,7 +164,7 @@ My strength is tying experiences that look unrelated into one job: **building tr
 
 ## 🚀 Featured Projects
 
-### 🛰️ Automation Network Testing Tool — *Samsung Electronics America (2022.04 – 2025.09, internal)*
+### 🛰️ Automation Network Testing Tool — *Samsung Electronics America (2022.12 – 2025.09, internal)*
 > Automated test system for Samsung mobile devices on SpaceX satellites
 
 - Developed and maintained modules of the automated test system
@@ -172,11 +172,11 @@ My strength is tying experiences that look unrelated into one job: **building tr
 - Automated logging and packet analysis with RCT · QCAT · Qualcomm testing tools
 - `Python` `Qualcomm QCAT/RCT` `Jenkins` `Jira` `5G/4G/Satellite Protocol`
 
-### 🥬 [kimchi-foreign-object-detection](https://github.com/yonghoonchoi88/kimchi-foreign-object-detection) — Foreign-object detection on a kimchi production line (2026.07 – 2026.11, 5-person team, PM)
+### 🥬 [kimchi-foreign-object-detection](https://github.com/yonghoonchoi88/kimchi-foreign-object-detection) — Foreign-object detection on a kimchi production line (2026.10, 5-person team, PM)
 > 900 real factory images · one full cycle of **label review → YOLO11n training and evaluation → auto-labeling → human re-review**
 
 - Built a Python · tkinter **labeling QA tool** and cross-review rules; fixed **52% (469)** of existing labels · **900/900** QA PASS
-- Session-level split to **prevent data leakage**; failure-driven improvements raised val mAP50 **0.622 → 0.756**
+- Session-level split to **prevent data leakage**; failure-driven improvements raised val mAP50 **0.622 → 0.756**; final test mAP50 **0.606** (scored once)
 - Integrated team work through **130** PR reviews and merges, acceptance tests **33/33**, NDA data handled securely
 - `YOLO11n` `PyTorch` `CUDA` `pandas` `tkinter` `GitHub PR workflow`
 - 📄 [Technical docs (Figma)](https://www.figma.com/design/peaPChl6cdBJjuzULYJkPk/Kimchi_Foreign_Object_Detection)
@@ -302,7 +302,7 @@ Problem Definition
 <a href="https://www.linkedin.com/in/yonghoon-choi-452241226"><img src="https://img.shields.io/badge/LinkedIn-Yonghoon_Choi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/yonghoonchoi88"><img src="https://img.shields.io/badge/GitHub-yonghoonchoi88-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
-*Open to: Technical Sales (Vision AI) · Vision AI Engineer · AI QA / MLOps*
+*Open to: Technical Sales · Application Engineering · AI Engineer*
 
 </div>
 

@@ -1,11 +1,11 @@
-<img width="1600" height="400" alt="James Yonghoon Choi banner" src="https://github.com/user-attachments/assets/71135805-d047-4c36-b40d-d25105514860" />
+<img width="1600" height="400" alt="Yonghoon (James) Choi banner" src="https://github.com/user-attachments/assets/71135805-d047-4c36-b40d-d25105514860" />
 
 <div align="center">
 
 **한국어** · [English](README.en.md)
 
 <a href="https://github.com/yonghoonchoi88">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=4F7BBF&center=true&vCenter=true&width=700&lines=5%2B+yrs+SQA+%26+Test+Automation+%40+Samsung+Electronics+USA;SpaceX+Starlink+satellite+network+validation;Vision+AI+%C2%B7+OpenCV+%C2%B7+YOLO11+%C2%B7+PyTorch+%C2%B7+FastAPI;7+yrs+B2B+overseas+sales+(Japan+%C2%B7+China);B.S.+Computer+Science+%40+University+of+Washington" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=4F7BBF&center=true&vCenter=true&width=700&lines=Technical+Sales+%C2%B7+Application+Engineering+%C2%B7+AI+Engineer;5%2B+yrs+SQA+%26+Test+Automation+(BTI+%C2%B7+Samsung+Electronics+America);SpaceX+Starlink+satellite+network+validation;Vision+AI+%C2%B7+OpenCV+%C2%B7+YOLO11+%C2%B7+PyTorch+%C2%B7+FastAPI;7+yrs+B2B+overseas+sales+(Japan+%C2%B7+China);B.S.+Computer+Science+%40+University+of+Washington" alt="typing"/>
 </a>
 
 <a href="mailto:y88.choi@gmail.com"><img src="https://img.shields.io/badge/Email-y88.choi%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
@@ -35,12 +35,13 @@ QA에서 몸에 익힌 방식 그대로 끝까지 검증합니다. 그리고 그
 
 | 시기 | 소속 | 역할 · 내용 |
 |:---:|---|---|
-| 2010.03 – 2017.03<br/><sub>경력</sub> | **KYSYS Corporation**<br/><sub>한국</sub> | 해외사업팀 매니저 — 일본·중국 B2B 수출, 총매출 **15%(약 400만 달러)** 성장, **2년 연속 최고 매출** |
-| 2020.06 – 2020.12<br/><sub>경력</sub> | **BTI Solution**<br/><sub>미국</sub> | Software QA Tester — 4CC · 5CC · ULCA 차세대 기능 검증 |
+| 2010.03 – 2017.03<br/><sub>경력</sub> | **KYSYS Corporation**<br/><sub>한국</sub> | Overseas Department Team Manager (해외사업부 팀 매니저) — 일본·중국 B2B 수출, 2015년 연 수출 **약 380만 달러**, **2년 연속 최고 매출** |
+| ~ 2018.06<br/><sub>학력</sub> | **Green River College**<br/><sub>미국</sub> | Aeronautical Science (항공 운항·정비) — **GPA 4.0** |
+| 2020.06 – 2020.12<br/><sub>경력</sub> | **BTI Solutions**<br/><sub>미국</sub> | Software QA Tester — 4CC · 5CC · ULCA 차세대 기능 검증 |
 | 2020.12 – 2025.09<br/><sub>경력</sub> | **Samsung Electronics America**<br/><sub>Bellevue, WA</sub> | SQA Software Engineer — **SpaceX × T-Mobile** 위성 프로젝트, Python 자동화 테스트 프레임워크 (TMO · VZW · AT&T) |
-| ~ 2022.08<br/><sub>학력</sub> | **University of Washington**<br/><sub>미국</sub> | B.S. Computer Science — **GPA 3.9 · Dean's List** |
+| 2020.09 – 2022.08<br/><sub>학력</sub> | **University of Washington**<br/><sub>미국</sub> | B.S. Computer Science & Software Engineering — **GPA 3.71 · Dean's List** (BTI · 삼성 풀타임 근무와 병행) |
 | 2026.07 – 2027.02<br/><sub>교육</sub> | **비솔(VISOL)**<br/><sub>한국</sub> | 현장 데이터 기반 Vision AI & 산업분야 Vertical AI 융합 전문가 양성 (전일제) |
-| **Next**<br/><sub>목표</sub> | — | **Technical Sales & Vision AI Engineer** |
+| **Next**<br/><sub>목표</sub> | — | **Technical Sales · Application Engineering · AI Engineer** |
 
 ---
 
@@ -50,7 +51,7 @@ QA에서 몸에 익힌 방식 그대로 끝까지 검증합니다. 그리고 그
 |---|:---:|---|
 | 위성 / 모바일 네트워크 SQA | **실무 5년** | Samsung Electronics America · SpaceX Starlink |
 | Python 테스트 자동화 | **실무 5년** | Qualcomm QCAT / RCT · Jenkins · Jira |
-| B2B 해외영업 | **실무 7년** | 일본 · 중국 · 매출 +15% |
+| B2B 해외영업 | **실무 7년** | 일본 13개 · 중국 2개 거래처 · 연 수출 약 380만 달러 |
 | 데이터 라벨링 QA · 팀 PM | 팀 프로젝트 | 900장 교차검수 · PR 130건 리뷰/머지 |
 | 머신비전 검사 | 프로젝트 | OpenCV · Rule 기반 OK/NG |
 | 딥러닝 비전 | 프로젝트 | YOLO11 · ResNet-18 Fine-tuning · Grad-CAM |
@@ -149,13 +150,13 @@ QA에서 몸에 익힌 방식 그대로 끝까지 검증합니다. 그리고 그
 
 | Area | Achievement |
 |---|---|
-| 🛰️ Satellite QA | **SpaceX × T-Mobile** 위성 프로젝트 기획–배포 전 단계 테스트 환경 설계 · 통합 검증 주도 (Samsung Electronics USA) |
-| 🤖 Test Automation | Python 멀티 네트워크 자동화 테스트 프레임워크 + QCAT/RCT 로그·패킷 분석 자동화 파이프라인 구축 (2022–2025) |
-| 💼 Overseas Sales | 일본·중국 해외영업 전략으로 총매출 **15%(약 400만 달러)** 성장, **2년 연속 최고 매출** · 고객 만족도 1위 |
-| 🎓 Academics | UW Computer Science **GPA 3.9 · Dean's List** / Green River College Aeronautical Science **GPA 4.0** |
+| 🛰️ Satellite QA | **SpaceX × T-Mobile** 위성 프로젝트 기획–배포 전 단계 테스트 환경 설계 · 통합 검증 주도 (Samsung Electronics America) |
+| 🤖 Test Automation | Python 멀티 네트워크 자동화 테스트 프레임워크 + QCAT/RCT 로그·패킷 분석 자동화 파이프라인 구축 (2022.12–2025.09) |
+| 💼 Overseas Sales | 일본·중국 B2B 수출을 2015년 연 **약 380만 달러**까지 확대 (일본 13개 · 중국 2개 거래처 직접 개척), **2년 연속 최고 매출** · 고객 만족도 1위 |
+| 🎓 Academics | UW Computer Science **GPA 3.71 · Dean's List** / Green River College Aeronautical Science **GPA 4.0** |
 | 🌱 Classification | 콩잎 질병 ResNet-18 — Val **0.767 → 0.993**, 최종 Test **0.953**, 병든 잎 놓침 Val **11 → 1** / Test **0** |
 | ⚙️ Serving | FastAPI + Redis 캐시 응답 **−91%** · Celery 비동기 접수 **9.1 ms** · 실환경 테스트 **27/27 PASS** |
-| 🥬 Detection | 조각김치 이물 YOLO11n — Val mAP50 **0.622 → 0.756**, 미검출 **159 → 60건** (5인 팀 PM) |
+| 🥬 Detection | 조각김치 이물 YOLO11n — Val mAP50 **0.622 → 0.756**, 미검출 **159 → 60건**, 최종 Test mAP50 **0.606** (5인 팀 PM) |
 | 🏷️ Data Quality | 라벨 검수 도구 직접 개발 — **900/900** QA PASS, 기존 라벨 **52%(469장)** 수정, PR 리뷰·merge **130건** |
 | ✋ Machine Vision | 실시간 손가락 개수 검사 — 정확도 **0.48 → 0.92**, 회귀 테스트 포함 **pytest 41건** |
 
@@ -163,7 +164,7 @@ QA에서 몸에 익힌 방식 그대로 끝까지 검증합니다. 그리고 그
 
 ## 🚀 Featured Projects
 
-### 🛰️ Automation Network Testing Tool — *Samsung Electronics USA (2022.04 – 2025.09, 사내 비공개)*
+### 🛰️ Automation Network Testing Tool — *Samsung Electronics America (2022.12 – 2025.09, 사내 비공개)*
 > SpaceX 위성용 삼성 모바일 기기 자동화 테스트 시스템
 
 - 자동화 테스트 시스템 모듈 개발 및 지속적 유지보수
@@ -171,11 +172,11 @@ QA에서 몸에 익힌 방식 그대로 끝까지 검증합니다. 그리고 그
 - RCT · QCAT · Qualcomm Testing Tools 연동 로깅 · 패킷 분석 자동화 파이프라인
 - `Python` `Qualcomm QCAT/RCT` `Jenkins` `Jira` `5G/4G/Satellite Protocol`
 
-### 🥬 [kimchi-foreign-object-detection](https://github.com/yonghoonchoi88/kimchi-foreign-object-detection) — 김치 제조 공정 이물 검출 (2026.07 – 2026.11, 5인 팀 PM)
+### 🥬 [kimchi-foreign-object-detection](https://github.com/yonghoonchoi88/kimchi-foreign-object-detection) — 김치 제조 공정 이물 검출 (2026.10, 5인 팀 PM)
 > 식품 공장 현장 데이터 900장 · **라벨 검수 → YOLO11n 학습·평가 → 자동 라벨 → 사람 재검수** 한 사이클
 
 - Python · tkinter **라벨 검수 도구** 개발 및 교차검수 규칙 설계, 기존 라벨 **52%(469장)** 수정 · QA PASS **900/900**
-- 촬영 세션 단위 Split으로 **Data Leakage 방지**, 실패 분석 기반 개선으로 Val mAP50 **0.622 → 0.756**
+- 촬영 세션 단위 Split으로 **Data Leakage 방지**, 실패 분석 기반 개선으로 Val mAP50 **0.622 → 0.756**, 최종 Test mAP50 **0.606** (1회 평가)
 - PR 리뷰·merge **130건**으로 팀 작업 통합, Acceptance Test **33/33**, NDA 데이터 보안 관리
 - `YOLO11n` `PyTorch` `CUDA` `pandas` `tkinter` `GitHub PR workflow`
 - 📄 [기술 문서 보기 (Figma)](https://www.figma.com/design/peaPChl6cdBJjuzULYJkPk/Kimchi_Foreign_Object_Detection)
@@ -301,7 +302,7 @@ Problem Definition
 <a href="https://www.linkedin.com/in/yonghoon-choi-452241226"><img src="https://img.shields.io/badge/LinkedIn-Yonghoon_Choi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/yonghoonchoi88"><img src="https://img.shields.io/badge/GitHub-yonghoonchoi88-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
-*Open to: Technical Sales (Vision AI) · Vision AI Engineer · AI QA / MLOps*
+*Open to: Technical Sales · Application Engineering · AI Engineer*
 
 </div>
 
